@@ -1,0 +1,7 @@
+book_id,book_name,author,category,price,status
+101,Python Basics,Ravi,Programming,450,Available
+102,Data Science,John,Technology,600,Available
+103,Learn Python,Anil,Programming,500,Issued
+104,World History,David,History,350,Available
+105,Science Today,Robert,Science,400,Available
+108,Machine Learning Basics,Thomas,Technology,700,Issued
